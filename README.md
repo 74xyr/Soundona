@@ -40,16 +40,17 @@ New recommendations every day, based on what you listen to. Your playlists are a
 
 ## Get an invite key
 
-Soundona is invite-only for now. Give us a little feedback, and you can get a key:
+Soundona is invite-only for now. You get your key on our Discord:
 
-1. [Request an invite](https://github.com/74xyr/Soundona/issues/new?template=invite.yml) and answer a few short questions.
-2. If you're in, we send your key privately on Discord.
-3. Try Soundona and tell us one thing you like and one thing that should be better.
+1. [Join our Discord](https://discord.gg/7r8gYQgzJS).
+2. Open a ticket in `create-ticket` and pick **Request**.
+3. We send you your key right there, plus a second one to give to a friend.
 
 **How long does a key last?**
 
-- **Not used yet:** you have 7 days to sign up with your key. After that it expires, and you'll need a new one.
-- **Used:** once you've signed up, your access is for life. Nothing expires and there's nothing to renew.
+- **Your key:** you have 7 days to sign up with it. After that it expires, and you'll need a new one.
+- **The key for your friend:** it never expires. It stays valid until someone uses it.
+- **Once you've signed up:** your access is for life. Nothing expires and there's nothing to renew.
 - Each key works once, for one account.
 
 Like the project? A star helps other people find it. It's optional and doesn't affect your request.
